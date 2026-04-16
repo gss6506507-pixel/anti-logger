@@ -1,20 +1,3 @@
-
---// VoidShell Anti Logger, Proxy idea from HttpSpy by depso, Modified by nullspecter.
-
-
---[[
-getfenv().Custom_Blacklist = {
-    -- "https://hi.com"
-} 
-
-getfenv().whitelist = {}
-getfenv()._blockwebhook = true
-getfenv().DEBUG = false
-
-loadstring(game:HttpGet("https://raw.githubusercontent.com/VoidShell-null/VoidShell-Hub/refs/heads/main/Scripts/Anti_Logger.luau"))()
-
-]]
-
 --// Because of this, Anti Logger can be detected ( But It's Suspicious, they blocking the security tool :D )
 if not DeadmaSaBasher then getgenv().DeadmaSaBasher = true;else return end;
 
@@ -635,4 +618,4 @@ end
 AddHooks()
 Hook:ApplyHooks()
 
-print("Anti Logger loaded successfully!")
+print("Anti Logger by gross")
